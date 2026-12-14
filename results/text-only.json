@@ -1,0 +1,361 @@
+{
+  "initial": {
+    "theme": "小型爵士三重奏，钢琴即兴，清晰的步行贝斯，稳定的爵士鼓律动，钢琴为主奏",
+    "bpm": 96,
+    "key": "D minor"
+  },
+  "turns": [
+    {
+      "seq": 1,
+      "text": "转到 E 大调，保持速度和配器",
+      "reply": "沿用当前速度和调性，把你的描述交给模型。",
+      "state": "scheduled",
+      "target": 25.04
+    },
+    {
+      "seq": 2,
+      "text": "加速到 128 BPM，保持调性和配器",
+      "reply": "沿用当前速度和调性，把你的描述交给模型。",
+      "state": "scheduled",
+      "target": 45.28
+    },
+    {
+      "seq": 3,
+      "text": "换成 Techno 电子舞曲，四拍底鼓和合成器低音，保持速度和调性",
+      "reply": "沿用当前速度和调性，把你的描述交给模型。",
+      "state": "scheduled",
+      "target": 69.28
+    }
+  ],
+  "plans": [
+    {
+      "seed": 794517904,
+      "caption": "An upbeat and groovy jazz-funk instrumental driven by a tight rhythm section featuring a walking electric bassline and crisp acoustic drums with prominent ride cymbal work. A warm Rhodes-style electric piano lays down sophisticated chords while a clean-toned electric guitar plays funky chord stabs and melodic fills. The arrangement features an extended improvisational middle section highlighted by virtuosic solos from both the electric guitar and piano, showcasing impressive runs and bluesy phrasing over the steady funk groove before returning to the main theme for the outro.",
+      "bpm": 96,
+      "keyscale": "D minor",
+      "timesignature": "4",
+      "duration": 240,
+      "language": "unknown"
+    },
+    {
+      "seed": 794517905,
+      "caption": "Live instrumental performance featuring instrumental ensemble. 转到 E 大调，保持速度和配器. A melodic reply over the same steady pulse. Theme: 小型爵士三重奏，钢琴即兴，清晰的步行贝斯，稳定的爵士鼓律动，钢琴为主奏. Instrumental, no vocals.",
+      "bpm": 96,
+      "keyscale": "D minor",
+      "timesignature": "4",
+      "duration": 240,
+      "language": "unknown"
+    },
+    {
+      "seed": 794517906,
+      "caption": "Live instrumental performance featuring instrumental ensemble. 加速到 128 BPM，保持调性和配器. A melodic reply over the same steady pulse. Theme: 小型爵士三重奏，钢琴即兴，清晰的步行贝斯，稳定的爵士鼓律动，钢琴为主奏. Instrumental, no vocals.",
+      "bpm": 96,
+      "keyscale": "D minor",
+      "timesignature": "4",
+      "duration": 240,
+      "language": "unknown"
+    },
+    {
+      "seed": 794517907,
+      "caption": "Live instrumental performance featuring instrumental ensemble. 换成 Techno 电子舞曲，四拍底鼓和合成器低音，保持速度和调性. A melodic reply over the same steady pulse. Theme: 小型爵士三重奏，钢琴即兴，清晰的步行贝斯，稳定的爵士鼓律动，钢琴为主奏. Instrumental, no vocals.",
+      "bpm": 96,
+      "keyscale": "D minor",
+      "timesignature": "4",
+      "duration": 240,
+      "language": "unknown"
+    }
+  ],
+  "packets": [
+    [
+      19.297,
+      1.98
+    ],
+    [
+      21.156,
+      5.98
+    ],
+    [
+      21.172,
+      9.98
+    ],
+    [
+      21.235,
+      13.98
+    ],
+    [
+      21.266,
+      17.98
+    ],
+    [
+      37.094,
+      20.48
+    ],
+    [
+      37.125,
+      24.48
+    ],
+    [
+      37.141,
+      28.48
+    ],
+    [
+      37.172,
+      32.48
+    ],
+    [
+      37.188,
+      36.48
+    ],
+    [
+      37.203,
+      37.26
+    ],
+    [
+      51.86,
+      39.76
+    ],
+    [
+      51.875,
+      43.76
+    ],
+    [
+      51.891,
+      47.76
+    ],
+    [
+      51.891,
+      51.76
+    ],
+    [
+      51.906,
+      55.76
+    ],
+    [
+      51.906,
+      57.5
+    ],
+    [
+      51.922,
+      61.02
+    ],
+    [
+      67.281,
+      63.52
+    ],
+    [
+      67.297,
+      67.52
+    ],
+    [
+      67.313,
+      71.52
+    ],
+    [
+      67.313,
+      75.52
+    ],
+    [
+      67.313,
+      79.52
+    ],
+    [
+      67.344,
+      81.5
+    ],
+    [
+      79.906,
+      85.5
+    ],
+    [
+      79.938,
+      89.5
+    ],
+    [
+      79.953,
+      93.5
+    ]
+  ],
+  "seconds": 93.5,
+  "measurements": [
+    {
+      "start": 0.0,
+      "offset": 2,
+      "duration": 16,
+      "rms_dbfs": -21.71,
+      "centroid_hz": 2257.7,
+      "rolloff85_hz": 5554.7,
+      "bass_pct": 75.531,
+      "treble_pct": 0.493,
+      "bpm": 94.1,
+      "bpm_strength": 0.743,
+      "bpm_candidates": [
+        94.1,
+        188.3,
+        62.7
+      ],
+      "bpm_scores": [
+        0.743,
+        0.489,
+        0.412
+      ],
+      "onsets_per_s": 2.88,
+      "chroma": [
+        0.0885,
+        0.0191,
+        0.1956,
+        0.023,
+        0.173,
+        0.1075,
+        0.0385,
+        0.0722,
+        0.0344,
+        0.1981,
+        0.023,
+        0.0273
+      ],
+      "key": "D minor",
+      "key_correlation": 0.737,
+      "key_margin": 0.002,
+      "key_candidates": [
+        "D minor",
+        "A minor",
+        "D major"
+      ]
+    },
+    {
+      "start": 25.04,
+      "offset": 2,
+      "duration": 16,
+      "rms_dbfs": -19.96,
+      "centroid_hz": 1619.8,
+      "rolloff85_hz": 2695.3,
+      "bass_pct": 57.62,
+      "treble_pct": 0.33,
+      "bpm": 94.8,
+      "bpm_strength": 0.784,
+      "bpm_candidates": [
+        94.8,
+        189.7,
+        63.2
+      ],
+      "bpm_scores": [
+        0.784,
+        0.578,
+        0.529
+      ],
+      "onsets_per_s": 3.7,
+      "chroma": [
+        0.1942,
+        0.0228,
+        0.2392,
+        0.0256,
+        0.0728,
+        0.1367,
+        0.0241,
+        0.0759,
+        0.0432,
+        0.1106,
+        0.0295,
+        0.0253
+      ],
+      "key": "D minor",
+      "key_correlation": 0.761,
+      "key_margin": 0.12,
+      "key_candidates": [
+        "D minor",
+        "F major",
+        "C major"
+      ]
+    },
+    {
+      "start": 45.28,
+      "offset": 2,
+      "duration": 16,
+      "rms_dbfs": -19.77,
+      "centroid_hz": 1339.5,
+      "rolloff85_hz": 2203.1,
+      "bass_pct": 55.117,
+      "treble_pct": 0.308,
+      "bpm": 95.0,
+      "bpm_strength": 0.757,
+      "bpm_candidates": [
+        95.0,
+        190.0,
+        63.3
+      ],
+      "bpm_scores": [
+        0.757,
+        0.548,
+        0.503
+      ],
+      "onsets_per_s": 3.7,
+      "chroma": [
+        0.1506,
+        0.0183,
+        0.2156,
+        0.0207,
+        0.0805,
+        0.1088,
+        0.0236,
+        0.0429,
+        0.0505,
+        0.1912,
+        0.0623,
+        0.0351
+      ],
+      "key": "D minor",
+      "key_correlation": 0.806,
+      "key_margin": 0.096,
+      "key_candidates": [
+        "D minor",
+        "A minor",
+        "F major"
+      ]
+    },
+    {
+      "start": 69.28,
+      "offset": 2,
+      "duration": 16,
+      "rms_dbfs": -22.61,
+      "centroid_hz": 1275.8,
+      "rolloff85_hz": 2109.4,
+      "bass_pct": 65.239,
+      "treble_pct": 0.275,
+      "bpm": 95.0,
+      "bpm_strength": 0.773,
+      "bpm_candidates": [
+        95.0,
+        190.0,
+        63.3
+      ],
+      "bpm_scores": [
+        0.773,
+        0.574,
+        0.524
+      ],
+      "onsets_per_s": 3.57,
+      "chroma": [
+        0.1334,
+        0.0283,
+        0.2227,
+        0.0271,
+        0.0812,
+        0.051,
+        0.0306,
+        0.0412,
+        0.0645,
+        0.2457,
+        0.0335,
+        0.0407
+      ],
+      "key": "A minor",
+      "key_correlation": 0.726,
+      "key_margin": 0.052,
+      "key_candidates": [
+        "A minor",
+        "D major",
+        "D minor"
+      ]
+    }
+  ]
+}

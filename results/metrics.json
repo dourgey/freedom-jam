@@ -1,0 +1,422 @@
+{
+  "summary": {
+    "model_load_s": 309.26887840000563,
+    "first_pcm_s": 59.803945899999235,
+    "playable_after_s": 61.709889099991415,
+    "count": 34,
+    "generation_s": 488.8001105999865,
+    "longest_packet_interval_s": 14.306582100020023,
+    "smallest_unbounded_margin_s": 7.349824299996257,
+    "late_packets": 0,
+    "chapter_times_s": [
+      88.577,
+      40.846,
+      40.134,
+      41.472,
+      41.839,
+      40.017,
+      38.574,
+      37.764,
+      41.655,
+      39.607,
+      38.314
+    ],
+    "rolled": 11,
+    "seconds": 675.84,
+    "rtf": 0.7232482697087869,
+    "recurrence": {
+      "excerpt_s": 10.0,
+      "checked": 67,
+      "max_cosine": 0.949042022228241,
+      "best_pair_s": [
+        650.0,
+        549.2
+      ],
+      "median_best": 0.8536766767501831
+    }
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "start": 0.0,
+      "duration": 61.44,
+      "rms_dbfs": -15.65,
+      "peak_dbfs": 2.21,
+      "longest_below_minus60_s": 0.7,
+      "estimated_bpm": 95.3,
+      "recurrence": {
+        "excerpt_s": 10.0,
+        "checked": 6,
+        "max_cosine": 0.5390798449516296,
+        "best_pair_s": [
+          10.0,
+          20.1
+        ],
+        "median_best": 0.4205275774002075
+      },
+      "sha256": "169083891f16bf20c913c78564b5c5c5cbb9daac0a2a8dbb08d46c82d545968b"
+    },
+    {
+      "chapter": 2,
+      "start": 61.44,
+      "duration": 61.44,
+      "rms_dbfs": -13.74,
+      "peak_dbfs": 3.33,
+      "longest_below_minus60_s": 0.0,
+      "estimated_bpm": 95.2,
+      "recurrence": {
+        "excerpt_s": 10.0,
+        "checked": 6,
+        "max_cosine": 0.6133391857147217,
+        "best_pair_s": [
+          40.0,
+          29.9
+        ],
+        "median_best": 0.5664394497871399
+      },
+      "sha256": "83cf25cb0392a9d43ef03f41b283e0a82d2c27078ced5e1dd8f73cc145d7b9e2"
+    },
+    {
+      "chapter": 3,
+      "start": 122.88,
+      "duration": 61.44,
+      "rms_dbfs": -12.64,
+      "peak_dbfs": 1.87,
+      "longest_below_minus60_s": 0.0,
+      "estimated_bpm": 95.2,
+      "recurrence": {
+        "excerpt_s": 10.0,
+        "checked": 6,
+        "max_cosine": 0.7783618569374084,
+        "best_pair_s": [
+          40.0,
+          19.8
+        ],
+        "median_best": 0.7255333662033081
+      },
+      "sha256": "c95b8af0c07c290262e0e5a64ab13e2207a8f0b9dd1a0cdfb96b6580f068dbd0"
+    },
+    {
+      "chapter": 4,
+      "start": 184.32,
+      "duration": 61.44,
+      "rms_dbfs": -14.04,
+      "peak_dbfs": 0.7,
+      "longest_below_minus60_s": 0.0,
+      "estimated_bpm": 95.2,
+      "recurrence": {
+        "excerpt_s": 10.0,
+        "checked": 6,
+        "max_cosine": 0.7620006799697876,
+        "best_pair_s": [
+          0.0,
+          20.2
+        ],
+        "median_best": 0.7541288733482361
+      },
+      "sha256": "e7914c87a2627eb77985885875bd596c29d196d2c05a1709e56044ba1bdaeb80"
+    },
+    {
+      "chapter": 5,
+      "start": 245.76,
+      "duration": 61.44,
+      "rms_dbfs": -15.81,
+      "peak_dbfs": 0.05,
+      "longest_below_minus60_s": 0.1,
+      "estimated_bpm": 95.2,
+      "recurrence": {
+        "excerpt_s": 10.0,
+        "checked": 6,
+        "max_cosine": 0.8152555227279663,
+        "best_pair_s": [
+          0.0,
+          10.1
+        ],
+        "median_best": 0.784508466720581
+      },
+      "sha256": "3b5c8c82c87e71c31fc78218f0e72416afc0c97f759128274d572a43a1467e76"
+    },
+    {
+      "chapter": 6,
+      "start": 307.2,
+      "duration": 61.44,
+      "rms_dbfs": -15.31,
+      "peak_dbfs": -0.52,
+      "longest_below_minus60_s": 0.0,
+      "estimated_bpm": 95.2,
+      "recurrence": {
+        "excerpt_s": 10.0,
+        "checked": 6,
+        "max_cosine": 0.8755841851234436,
+        "best_pair_s": [
+          20.0,
+          50.3
+        ],
+        "median_best": 0.8464847803115845
+      },
+      "sha256": "5ca644180b28218215e79028bea9552a8bd132adfee71c07d3814690290112db"
+    },
+    {
+      "chapter": 7,
+      "start": 368.64,
+      "duration": 61.44,
+      "rms_dbfs": -15.44,
+      "peak_dbfs": -0.23,
+      "longest_below_minus60_s": 0.0,
+      "estimated_bpm": 95.2,
+      "recurrence": {
+        "excerpt_s": 10.0,
+        "checked": 6,
+        "max_cosine": 0.8546487092971802,
+        "best_pair_s": [
+          20.0,
+          30.1
+        ],
+        "median_best": 0.7964361906051636
+      },
+      "sha256": "f71e7b6d183020edd9ea69c600b0e77c786224dc2c5fe23d06574c76ba4e0229"
+    },
+    {
+      "chapter": 8,
+      "start": 430.08,
+      "duration": 61.44,
+      "rms_dbfs": -16.1,
+      "peak_dbfs": -0.82,
+      "longest_below_minus60_s": 0.0,
+      "estimated_bpm": 95.2,
+      "recurrence": {
+        "excerpt_s": 10.0,
+        "checked": 6,
+        "max_cosine": 0.9472317099571228,
+        "best_pair_s": [
+          30.0,
+          40.1
+        ],
+        "median_best": 0.8993871808052063
+      },
+      "sha256": "28bd4a11d7295cd15342d0da6259b4cb581ef0dc3a19822738a65f52f179d7a7"
+    },
+    {
+      "chapter": 9,
+      "start": 491.52,
+      "duration": 61.44,
+      "rms_dbfs": -16.25,
+      "peak_dbfs": -1.37,
+      "longest_below_minus60_s": 0.0,
+      "estimated_bpm": 95.2,
+      "recurrence": {
+        "excerpt_s": 10.0,
+        "checked": 6,
+        "max_cosine": 0.9241836667060852,
+        "best_pair_s": [
+          20.0,
+          9.9
+        ],
+        "median_best": 0.9082913994789124
+      },
+      "sha256": "81f3f9fd2a7c58423de9963f341583c70b67b24dcaad86041faab620411fc0c8"
+    },
+    {
+      "chapter": 10,
+      "start": 552.96,
+      "duration": 61.44,
+      "rms_dbfs": -16.55,
+      "peak_dbfs": 0.1,
+      "longest_below_minus60_s": 0.1,
+      "estimated_bpm": 95.2,
+      "recurrence": {
+        "excerpt_s": 10.0,
+        "checked": 6,
+        "max_cosine": 0.93243008852005,
+        "best_pair_s": [
+          0.0,
+          50.4
+        ],
+        "median_best": 0.9072257876396179
+      },
+      "sha256": "f86903c2762a57fc602934a70812ca6438589bd05953b0047b98daace57c17b7"
+    },
+    {
+      "chapter": 11,
+      "start": 614.4,
+      "duration": 61.44,
+      "rms_dbfs": -17.4,
+      "peak_dbfs": -0.12,
+      "longest_below_minus60_s": 0.1,
+      "estimated_bpm": 95.2,
+      "recurrence": {
+        "excerpt_s": 10.0,
+        "checked": 6,
+        "max_cosine": 0.9368307590484619,
+        "best_pair_s": [
+          0.0,
+          50.4
+        ],
+        "median_best": 0.9014667272567749
+      },
+      "sha256": "34fd3f38f8abe4ebe9596834550a153763020a5dceead5a1f91058116f216def"
+    }
+  ],
+  "joins": [
+    {
+      "kind": "packet",
+      "time": 61.44,
+      "sample_jump": 0.030289627611637115,
+      "jump_percentile": 85.12,
+      "level_before_dbfs": -10.89,
+      "level_after_dbfs": -15.11
+    },
+    {
+      "kind": "new_tokens",
+      "time": 71.68,
+      "sample_jump": 0.0019475668668746948,
+      "jump_percentile": 16.12,
+      "level_before_dbfs": -15.44,
+      "level_after_dbfs": -14.4
+    },
+    {
+      "kind": "packet",
+      "time": 122.88,
+      "sample_jump": 0.022280722856521606,
+      "jump_percentile": 83.06,
+      "level_before_dbfs": -12.97,
+      "level_after_dbfs": -12.1
+    },
+    {
+      "kind": "new_tokens",
+      "time": 133.12,
+      "sample_jump": 0.00813915953040123,
+      "jump_percentile": 72.42,
+      "level_before_dbfs": -13.86,
+      "level_after_dbfs": -12.43
+    },
+    {
+      "kind": "packet",
+      "time": 184.32,
+      "sample_jump": 0.007433861494064331,
+      "jump_percentile": 56.74,
+      "level_before_dbfs": -12.82,
+      "level_after_dbfs": -12.29
+    },
+    {
+      "kind": "new_tokens",
+      "time": 194.56,
+      "sample_jump": 0.01198616623878479,
+      "jump_percentile": 79.49,
+      "level_before_dbfs": -12.81,
+      "level_after_dbfs": -15.21
+    },
+    {
+      "kind": "packet",
+      "time": 245.76,
+      "sample_jump": 0.002077663317322731,
+      "jump_percentile": 17.02,
+      "level_before_dbfs": -14.05,
+      "level_after_dbfs": -15.18
+    },
+    {
+      "kind": "new_tokens",
+      "time": 256.0,
+      "sample_jump": 0.0021592751145362854,
+      "jump_percentile": 28.7,
+      "level_before_dbfs": -15.83,
+      "level_after_dbfs": -14.88
+    },
+    {
+      "kind": "packet",
+      "time": 307.2,
+      "sample_jump": 0.005208522081375122,
+      "jump_percentile": 55.91,
+      "level_before_dbfs": -16.68,
+      "level_after_dbfs": -16.11
+    },
+    {
+      "kind": "new_tokens",
+      "time": 317.44,
+      "sample_jump": 0.016422510147094727,
+      "jump_percentile": 83.83,
+      "level_before_dbfs": -14.91,
+      "level_after_dbfs": -15.41
+    },
+    {
+      "kind": "packet",
+      "time": 368.64,
+      "sample_jump": 0.003898248076438904,
+      "jump_percentile": 60.04,
+      "level_before_dbfs": -15.18,
+      "level_after_dbfs": -15.27
+    },
+    {
+      "kind": "new_tokens",
+      "time": 378.88,
+      "sample_jump": 0.009088695049285889,
+      "jump_percentile": 71.83,
+      "level_before_dbfs": -15.49,
+      "level_after_dbfs": -15.37
+    },
+    {
+      "kind": "packet",
+      "time": 430.08,
+      "sample_jump": 0.0023260265588760376,
+      "jump_percentile": 42.84,
+      "level_before_dbfs": -14.91,
+      "level_after_dbfs": -13.94
+    },
+    {
+      "kind": "new_tokens",
+      "time": 440.32,
+      "sample_jump": 0.008132383227348328,
+      "jump_percentile": 90.97,
+      "level_before_dbfs": -15.3,
+      "level_after_dbfs": -14.79
+    },
+    {
+      "kind": "packet",
+      "time": 491.52,
+      "sample_jump": 0.00028699636459350586,
+      "jump_percentile": 2.44,
+      "level_before_dbfs": -13.83,
+      "level_after_dbfs": -16.71
+    },
+    {
+      "kind": "new_tokens",
+      "time": 501.76,
+      "sample_jump": 0.0038155242800712585,
+      "jump_percentile": 57.22,
+      "level_before_dbfs": -14.69,
+      "level_after_dbfs": -16.11
+    },
+    {
+      "kind": "packet",
+      "time": 552.96,
+      "sample_jump": 0.0071137771010398865,
+      "jump_percentile": 76.73,
+      "level_before_dbfs": -16.81,
+      "level_after_dbfs": -14.82
+    },
+    {
+      "kind": "new_tokens",
+      "time": 563.2,
+      "sample_jump": 0.009390383958816528,
+      "jump_percentile": 85.17,
+      "level_before_dbfs": -18.04,
+      "level_after_dbfs": -14.53
+    },
+    {
+      "kind": "packet",
+      "time": 614.4,
+      "sample_jump": 0.004703342914581299,
+      "jump_percentile": 66.98,
+      "level_before_dbfs": -15.28,
+      "level_after_dbfs": -17.71
+    },
+    {
+      "kind": "new_tokens",
+      "time": 624.64,
+      "sample_jump": 0.0073295291513204575,
+      "jump_percentile": 84.83,
+      "level_before_dbfs": -15.09,
+      "level_after_dbfs": -19.91
+    }
+  ]
+}

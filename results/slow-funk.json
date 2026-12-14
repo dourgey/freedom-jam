@@ -1,0 +1,228 @@
+{
+  "theme": "夜晚的爵士四重奏，忧郁的钢琴短句，轻柔的刷鼓和拨弦贝斯，疏朗，留白",
+  "seed": 989556895,
+  "turns": [
+    {
+      "seq": 1,
+      "text": "转到 G 大调",
+      "reply": "下一句尝试转到 G 大调。",
+      "bpm": 96,
+      "key": "G major",
+      "style": "",
+      "state": "scheduled",
+      "target": 28.575,
+      "sent_position_s": 3.3493333333333375,
+      "wait_s": 25.23
+    },
+    {
+      "seq": 2,
+      "text": "放慢到 80 BPM",
+      "reply": "下一句尝试速度改为 80 BPM。",
+      "bpm": 80,
+      "key": "G major",
+      "style": "",
+      "state": "scheduled",
+      "target": 72.91,
+      "sent_position_s": 28.909333333333333,
+      "wait_s": 44.0
+    },
+    {
+      "seq": 3,
+      "text": "换成放克",
+      "reply": "下一句尝试切换到放克。",
+      "bpm": 80,
+      "key": "G major",
+      "style": "放克",
+      "state": "scheduled",
+      "target": 119.92,
+      "sent_position_s": 73.25866666666667,
+      "wait_s": 46.66
+    }
+  ],
+  "first_play_s": 20.016,
+  "last_played_s": 133.17066666666668,
+  "min_buffer_s": 9.52066666666667,
+  "gaps": 0,
+  "measurements": [
+    {
+      "start": 0,
+      "offset": 2,
+      "duration": 16,
+      "rms_dbfs": -17.02,
+      "centroid_hz": 2708.0,
+      "rolloff85_hz": 8320.3,
+      "bass_pct": 50.351,
+      "treble_pct": 0.808,
+      "bpm": 95.9,
+      "bpm_strength": 0.783,
+      "bpm_candidates": [
+        95.9,
+        191.8,
+        63.9
+      ],
+      "bpm_scores": [
+        0.783,
+        0.581,
+        0.526
+      ],
+      "onsets_per_s": 3.57,
+      "chroma": [
+        0.1058,
+        0.0385,
+        0.1479,
+        0.0257,
+        0.0941,
+        0.1605,
+        0.014,
+        0.089,
+        0.0267,
+        0.1707,
+        0.096,
+        0.0312
+      ],
+      "key": "D minor",
+      "key_correlation": 0.888,
+      "key_margin": 0.064,
+      "key_candidates": [
+        "D minor",
+        "F major",
+        "A minor"
+      ]
+    },
+    {
+      "start": 28.575,
+      "offset": 2,
+      "duration": 16,
+      "rms_dbfs": -16.37,
+      "centroid_hz": 1601.3,
+      "rolloff85_hz": 2789.1,
+      "bass_pct": 26.137,
+      "treble_pct": 0.378,
+      "bpm": 97.9,
+      "bpm_strength": 0.608,
+      "bpm_candidates": [
+        97.9,
+        195.8,
+        65.3
+      ],
+      "bpm_scores": [
+        0.608,
+        0.442,
+        0.386
+      ],
+      "onsets_per_s": 4.33,
+      "chroma": [
+        0.0066,
+        0.0078,
+        0.2111,
+        0.0035,
+        0.1547,
+        0.0021,
+        0.0402,
+        0.2285,
+        0.0032,
+        0.2505,
+        0.0049,
+        0.087
+      ],
+      "key": "D major",
+      "key_correlation": 0.826,
+      "key_margin": 0.082,
+      "key_candidates": [
+        "D major",
+        "G major",
+        "A major"
+      ]
+    },
+    {
+      "start": 72.91,
+      "offset": 2,
+      "duration": 16,
+      "rms_dbfs": -17.22,
+      "centroid_hz": 2712.7,
+      "rolloff85_hz": 8250.0,
+      "bass_pct": 52.303,
+      "treble_pct": 0.985,
+      "bpm": 81.0,
+      "bpm_strength": 0.818,
+      "bpm_candidates": [
+        81.0,
+        162.0,
+        54.0
+      ],
+      "bpm_scores": [
+        0.818,
+        0.814,
+        0.732
+      ],
+      "onsets_per_s": 3.57,
+      "chroma": [
+        0.0755,
+        0.0241,
+        0.1878,
+        0.0137,
+        0.0992,
+        0.0057,
+        0.0922,
+        0.1798,
+        0.0122,
+        0.0757,
+        0.0123,
+        0.222
+      ],
+      "key": "G major",
+      "key_correlation": 0.873,
+      "key_margin": 0.014,
+      "key_candidates": [
+        "G major",
+        "B minor",
+        "D major"
+      ]
+    },
+    {
+      "start": 119.92,
+      "offset": 2,
+      "duration": 16,
+      "rms_dbfs": -17.82,
+      "centroid_hz": 1743.6,
+      "rolloff85_hz": 3914.1,
+      "bass_pct": 67.884,
+      "treble_pct": 0.39,
+      "bpm": 80.0,
+      "bpm_strength": 0.705,
+      "bpm_candidates": [
+        80.0,
+        160.0,
+        53.3
+      ],
+      "bpm_scores": [
+        0.705,
+        0.671,
+        0.591
+      ],
+      "onsets_per_s": 4.08,
+      "chroma": [
+        0.0223,
+        0.02,
+        0.175,
+        0.041,
+        0.152,
+        0.0266,
+        0.0728,
+        0.1192,
+        0.0446,
+        0.1508,
+        0.0424,
+        0.1332
+      ],
+      "key": "D major",
+      "key_correlation": 0.839,
+      "key_margin": 0.182,
+      "key_candidates": [
+        "D major",
+        "G major",
+        "B minor"
+      ]
+    }
+  ]
+}

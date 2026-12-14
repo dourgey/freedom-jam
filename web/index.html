@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080809">
+  <title>Freedom Jam</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/player.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Freedom Jam</h1>
+    <a href="https://acemusic.ai" target="_blank" rel="noopener noreferrer">ACE Music
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M7 4h13v13"/></svg>
+    </a>
+  </header>
+  <section class="monitor" aria-label="播放状态">
+    <canvas aria-hidden="true"></canvas>
+    <div class="telemetry">
+      <div><span id="state" role="status">正在连接</span></div>
+      <div><span>乐章 <b id="chapter">—</b></span></div>
+      <div><span>缓冲 <b id="buffer">0.0</b> s</span></div>
+    </div>
+  </section>
+  <p role="alert" id="error" hidden></p>
+  <form id="player">
+    <div class="theme-label">
+      <label for="theme">音乐主题</label>
+      <span>开始后，可以用对话引导演奏</span>
+    </div>
+    <textarea id="theme" maxlength="500" required rows="2" spellcheck="false"
+      placeholder="描述想听的场景、乐器与节奏">夜雨中的爵士三重奏，温暖的电钢琴、拨弦贝斯和轻柔的刷鼓</textarea>
+    <div id="session-theme" hidden>
+      <span>初始主题</span><strong></strong>
+      <button id="restore" type="button" hidden title="在对话框中填入“回到最初的主题”">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8"/></svg>
+        回到主题
+      </button>
+    </div>
+    <div class="controls">
+      <div class="field tempo">
+        <label for="bpm">BPM</label>
+        <button type="button" id="minus" aria-label="降低速度">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16"/></svg>
+        </button>
+        <input id="bpm" type="number" required min="60" max="160" value="96" inputmode="numeric">
+        <button type="button" id="plus" aria-label="提高速度">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg>
+        </button>
+      </div>
+      <div class="field pitch">
+        <label for="key">调性</label>
+        <select id="key" required></select>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m4 8 8 8 8-8"/></svg>
+      </div>
+      <output for="bpm" class="field playback-target" title="当前乐句的目标速度，未测量实际音频">
+        目标速度 <strong><span id="target-bpm"></span> BPM</strong>
+      </output>
+      <output for="key" class="field playback-target" title="当前乐句的目标调性，未测量实际音频">
+        目标调性 <strong id="target-key"></strong>
+      </output>
+      <div class="volume">
+        <button type="button" id="mute" aria-label="静音">
+          <svg aria-hidden="true" viewBox="0 0 32 32">
+            <path d="M2 13q0-1.5 1.5-1.5H9l7-6v21l-7-6H3.5Q2 20.5 2 19Z"/>
+            <path class="audible" d="M22 11q5 5 0 10M25.5 7q9 9 0 18"/>
+            <path class="silent" d="m22 12 8 8m0-8-8 8"/>
+          </svg>
+        </button>
+        <input id="volume" type="range" min="0" max="100" value="58" aria-label="音量">
+      </div>
+      <button type="submit" id="toggle">
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path class="play" d="M5 4q0-2 2-1l14 8q2 1 0 2L7 21q-2 1-2-1Z"/>
+          <rect class="stop" x="4" y="4" width="16" height="16" rx="2"/>
+        </svg>
+        <span>开始即兴</span>
+      </button>
+    </div>
+  </form>
+  <form id="dialogue" hidden autocomplete="off">
+    <div class="dialogue-heading">
+      <label for="cue">即兴对话</label>
+      <span>4/4 拍 · 可转调、变速、换风格</span>
+    </div>
+    <div id="examples">
+      <span>试试这样说</span>
+      <button type="button">让贝斯接过旋律</button>
+      <button type="button">转到 F 大调</button>
+      <button type="button">加速到 120 BPM</button>
+      <button type="button">换成放克</button>
+    </div>
+    <ol id="history" aria-label="本次演奏的对话" aria-live="polite" aria-relevant="additions" tabindex="0" hidden></ol>
+    <div class="composer">
+      <input id="cue" type="text" maxlength="180" required disabled enterkeyhint="send"
+        placeholder="下一句想怎么变？">
+      <button id="send" type="submit" disabled>
+        发送
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg>
+      </button>
+    </div>
+    <p id="cue-error" role="alert" hidden></p>
+  </form>
+</main>
+</body>
+</html>

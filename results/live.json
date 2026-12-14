@@ -1,0 +1,358 @@
+{
+  "summary": {
+    "theme": "夕阳下的合成器放克，切分节奏的贝斯，明亮的合成器独奏和有力度的电子鼓",
+    "bpm": 118,
+    "key": "A minor",
+    "seed": 139756994,
+    "source": "localhost Chromium headless muted Web Audio, 500 ms polls",
+    "first_observed": 78.719,
+    "observed_playing_span_s": 139.297,
+    "first_chapter_events": [
+      {
+        "title": "Freedom Jam",
+        "status": "播放中 · 缓冲耗尽 0 次",
+        "chapter": "1",
+        "queued": 18.2,
+        "error": "",
+        "gaps": 0,
+        "clock": 78.70933333333333,
+        "elapsed": 78.719
+      },
+      {
+        "title": "Freedom Jam",
+        "status": "播放中 · 缓冲耗尽 0 次",
+        "chapter": "2",
+        "queued": 34.4,
+        "error": "",
+        "gaps": 0,
+        "clock": 139.94933333333333,
+        "elapsed": 139.954
+      },
+      {
+        "title": "Freedom Jam",
+        "status": "播放中 · 缓冲耗尽 0 次",
+        "chapter": "3",
+        "queued": 34.2,
+        "error": "",
+        "gaps": 0,
+        "clock": 199.54933333333332,
+        "elapsed": 199.561
+      }
+    ],
+    "minimum_queue_s": 3.8,
+    "max_queue_s": 37.5,
+    "underruns": 0,
+    "final": {
+      "console_errors": [],
+      "first": 78.719,
+      "final": "就绪"
+    }
+  },
+  "plans": [
+    {
+      "caption": "An energetic and sophisticated jazz fusion piece driven by a virtuosic piano performance with cascading arpeggios and rich chordal work. A tight rhythm section featuring an active walking bassline and crisp drumming lays down an upbeat swing groove. The arrangement begins with shimmering electric piano chords before launching into the main theme. The track is punctuated by brief instrumental solos, including a soaring flute-like synth lead and intricate interplay between all instruments. A surprising shift occurs midway through when the key changes to a more dramatic minor key for a grander passage before returning to the initial lively feel for the finale.",
+      "bpm": 118,
+      "keyscale": "A minor",
+      "timesignature": "4",
+      "duration": 240,
+      "language": "unknown"
+    },
+    {
+      "caption": "An instrumental smooth jazz piece with strong fusion influences, reminiscent of late 80s or early 90s studio session recordings. The track opens with an explosive synth flourish before settling into a polished groove driven by a prominent, melodic fretless bass line that slides smoothly through the changes. A crisp drum machine provides a steady backbeat while shimmering electric piano chords lay down the harmonic foundation. The lead melody is carried entirely by an expressive synthesizer, characterized by fluid pitch bends, rapid-fire arpeggios, and a vocal-like quality, especially during extended solo sections where it explores complex runs and soaring melodies over the tight rhythm section.",
+      "bpm": 118,
+      "keyscale": "A minor",
+      "timesignature": "4",
+      "duration": 240
+    }
+  ],
+  "packets": [
+    {
+      "arrival": 76.33,
+      "chapter": 1,
+      "start_s": 0.0,
+      "duration": 2.4461041666666667
+    },
+    {
+      "arrival": 78.43,
+      "chapter": 1,
+      "start_s": 2.4461041666666667,
+      "duration": 4.0
+    },
+    {
+      "arrival": 78.549,
+      "chapter": 1,
+      "start_s": 6.446104166666666,
+      "duration": 4.0
+    },
+    {
+      "arrival": 78.592,
+      "chapter": 1,
+      "start_s": 10.446104166666666,
+      "duration": 4.0
+    },
+    {
+      "arrival": 78.632,
+      "chapter": 1,
+      "start_s": 14.446104166666666,
+      "duration": 4.0
+    },
+    {
+      "arrival": 93.285,
+      "chapter": 1,
+      "start_s": 18.446104166666668,
+      "duration": 4.0
+    },
+    {
+      "arrival": 93.417,
+      "chapter": 1,
+      "start_s": 22.446104166666668,
+      "duration": 4.0
+    },
+    {
+      "arrival": 93.47,
+      "chapter": 1,
+      "start_s": 26.446104166666668,
+      "duration": 4.0
+    },
+    {
+      "arrival": 93.523,
+      "chapter": 1,
+      "start_s": 30.446104166666668,
+      "duration": 4.0
+    },
+    {
+      "arrival": 93.571,
+      "chapter": 1,
+      "start_s": 34.446104166666665,
+      "duration": 4.0
+    },
+    {
+      "arrival": 93.578,
+      "chapter": 1,
+      "start_s": 38.446104166666665,
+      "duration": 0.48
+    },
+    {
+      "arrival": 107.683,
+      "chapter": 1,
+      "start_s": 38.92610416666667,
+      "duration": 4.0
+    },
+    {
+      "arrival": 107.795,
+      "chapter": 1,
+      "start_s": 42.92610416666667,
+      "duration": 4.0
+    },
+    {
+      "arrival": 107.841,
+      "chapter": 1,
+      "start_s": 46.92610416666667,
+      "duration": 4.0
+    },
+    {
+      "arrival": 107.883,
+      "chapter": 1,
+      "start_s": 50.92610416666667,
+      "duration": 4.0
+    },
+    {
+      "arrival": 107.918,
+      "chapter": 1,
+      "start_s": 54.92610416666667,
+      "duration": 4.0
+    },
+    {
+      "arrival": 107.921,
+      "chapter": 1,
+      "start_s": 58.92610416666667,
+      "duration": 0.48
+    },
+    {
+      "arrival": 122.201,
+      "chapter": 1,
+      "start_s": 59.406104166666665,
+      "duration": 2.0338958333333332
+    },
+    {
+      "arrival": 122.309,
+      "chapter": 2,
+      "start_s": 61.44,
+      "duration": 4.0
+    },
+    {
+      "arrival": 122.392,
+      "chapter": 2,
+      "start_s": 65.44,
+      "duration": 4.0
+    },
+    {
+      "arrival": 122.439,
+      "chapter": 2,
+      "start_s": 69.44,
+      "duration": 4.0
+    },
+    {
+      "arrival": 122.477,
+      "chapter": 2,
+      "start_s": 73.44,
+      "duration": 4.0
+    },
+    {
+      "arrival": 122.495,
+      "chapter": 2,
+      "start_s": 77.44,
+      "duration": 2.4461041666666667
+    },
+    {
+      "arrival": 136.7,
+      "chapter": 2,
+      "start_s": 79.88610416666667,
+      "duration": 4.0
+    },
+    {
+      "arrival": 136.803,
+      "chapter": 2,
+      "start_s": 83.88610416666667,
+      "duration": 4.0
+    },
+    {
+      "arrival": 136.839,
+      "chapter": 2,
+      "start_s": 87.88610416666667,
+      "duration": 4.0
+    },
+    {
+      "arrival": 136.878,
+      "chapter": 2,
+      "start_s": 91.88610416666667,
+      "duration": 4.0
+    },
+    {
+      "arrival": 149.608,
+      "chapter": 2,
+      "start_s": 95.88610416666667,
+      "duration": 4.0
+    },
+    {
+      "arrival": 149.622,
+      "chapter": 2,
+      "start_s": 99.88610416666667,
+      "duration": 0.48
+    },
+    {
+      "arrival": 151.141,
+      "chapter": 2,
+      "start_s": 100.36610416666667,
+      "duration": 4.0
+    },
+    {
+      "arrival": 151.241,
+      "chapter": 2,
+      "start_s": 104.36610416666667,
+      "duration": 4.0
+    },
+    {
+      "arrival": 161.979,
+      "chapter": 2,
+      "start_s": 108.36610416666667,
+      "duration": 4.0
+    },
+    {
+      "arrival": 162.082,
+      "chapter": 2,
+      "start_s": 112.36610416666667,
+      "duration": 4.0
+    },
+    {
+      "arrival": 162.124,
+      "chapter": 2,
+      "start_s": 116.36610416666667,
+      "duration": 4.0
+    },
+    {
+      "arrival": 173.995,
+      "chapter": 2,
+      "start_s": 120.36610416666667,
+      "duration": 0.48
+    },
+    {
+      "arrival": 174.056,
+      "chapter": 3,
+      "start_s": 120.84610416666666,
+      "duration": 2.4461041666666667
+    },
+    {
+      "arrival": 174.113,
+      "chapter": 3,
+      "start_s": 123.29220833333333,
+      "duration": 4.0
+    },
+    {
+      "arrival": 174.2,
+      "chapter": 3,
+      "start_s": 127.29220833333333,
+      "duration": 4.0
+    },
+    {
+      "arrival": 184.967,
+      "chapter": 3,
+      "start_s": 131.29220833333332,
+      "duration": 4.0
+    },
+    {
+      "arrival": 185.054,
+      "chapter": 3,
+      "start_s": 135.29220833333332,
+      "duration": 4.0
+    },
+    {
+      "arrival": 186.396,
+      "chapter": 3,
+      "start_s": 139.29220833333332,
+      "duration": 4.0
+    },
+    {
+      "arrival": 196.834,
+      "chapter": 3,
+      "start_s": 143.29220833333332,
+      "duration": 4.0
+    },
+    {
+      "arrival": 196.947,
+      "chapter": 3,
+      "start_s": 147.29220833333332,
+      "duration": 4.0
+    },
+    {
+      "arrival": 196.988,
+      "chapter": 3,
+      "start_s": 151.29220833333332,
+      "duration": 4.0
+    },
+    {
+      "arrival": 208.934,
+      "chapter": 3,
+      "start_s": 155.29220833333332,
+      "duration": 4.0
+    },
+    {
+      "arrival": 208.949,
+      "chapter": 3,
+      "start_s": 159.29220833333332,
+      "duration": 0.48
+    },
+    {
+      "arrival": 209.039,
+      "chapter": 3,
+      "start_s": 159.77220833333334,
+      "duration": 4.0
+    },
+    {
+      "arrival": 209.076,
+      "chapter": 3,
+      "start_s": 163.77220833333334,
+      "duration": 4.0
+    }
+  ]
+}
